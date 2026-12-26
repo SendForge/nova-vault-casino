@@ -1,7 +1,7 @@
 import { Link, NavLink } from 'react-router-dom'
 import { Search, User, Wallet } from 'lucide-react'
 
- cons  t navLinks = [
+const navLinks = [
   { to: '/', label: 'Lobby' },
   { to: '/games', label: 'Games' },
   { to: '/promotions', label: 'Promotions' },
@@ -29,8 +29,7 @@ export default function Navbar() {
                 key={link.to}
                 to={link.to}
                 className={({ isActive }) =>
-                  `px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
-                    isActive
+                  `px-4 py-2 rounded-lg text-sm font-medium transition-colors ${\n                    isActive
                       ? 'text-casino-gold bg-casino-gold/10'
                       : 'text-gray-300 hover:text-white hover:bg-white/5'
                   }`
