@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-casino-black text-white antialiased;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply bg-casino-gold text-casino-black font-semibold px-6 py-2.5 rounded-lg 
+           hover:bg-casino-gold-light transition-all duration-200 
+           shadow-gold active:scale-95;
+  }
+  
+  .btn-outline {
+    @apply border border-casino-gold/40 text-casino-gold font-medium px-5 py-2 rounded-lg
+           hover:bg-casino-gold/10 transition-all duration-200;
+  }
+
+  .card-glass {
+    @apply bg-casino-card/80 backdrop-blur-sm border border-white/5 rounded-xl shadow-card;
+  }
+}
